@@ -308,14 +308,14 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '24.x' # trusted publishing needs npm >= 11.5.1
+          node-version: '24.x' # stage publish needs npm >= 11.15.0
           registry-url: 'https://registry.npmjs.org'
       - run: |
           cd wasm/module
           npm install
       - run: |
           cd wasm/module
-          npm publish --access public
+          npm stage publish --access public # a maintainer approves the staged version on npmjs.com
 
 
 
