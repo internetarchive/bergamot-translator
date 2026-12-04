@@ -5,7 +5,7 @@
   "homepage": "https://github.com/internetarchive/bergamot-translator#readme",
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/internetarchive/bergamot-translator.git"
+    "url": "git+https://github.com/internetarchive/bergamot-translator.git"
   },
   "keywords": [
     "machine",
