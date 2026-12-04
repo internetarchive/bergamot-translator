@@ -315,7 +315,8 @@ jobs:
           npm install
       - run: |
           cd wasm/module
-          npm stage publish --access public # a maintainer approves the staged version on npmjs.com
+          # A maintainer approves the staged version on npmjs.com
+          npm stage publish --access public --tag latest # -ia.N versions are semver prereleases, which npm only publishes with an explicit tag
 
 
 
