@@ -21,6 +21,9 @@ env:
   ccache_compresslevel: 9
   ccache_maxsize: 200M
   ccache_cmake: -DCMAKE_CXX_COMPILER_LAUNCHER=ccache -DCMAKE_C_COMPILER_LAUNCHER=ccache
+  # CMake 4 rejects cmake_minimum_required < 3.5, which emsdk's ccache (via zstd) and
+  # several 3rd_party deps (sentencepiece, spdlog, ...) still declare.
+  CMAKE_POLICY_VERSION_MINIMUM: "3.5"
 
 jobs:
     # Disabled for this fork
